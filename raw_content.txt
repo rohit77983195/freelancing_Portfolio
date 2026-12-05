@@ -1,0 +1,309 @@
+{
+  "profile": {
+    "name": "Rohit Chavan",
+    "fullName": "Rohit P. Chavan",
+    "title": "BSc Data Science Student | Data Analyst | ML Explorer | Dashboard Developer",
+    "tagline": "Learning to solve problems through data and code",
+    "bio": "Raw data doesn't tell you much on its own. I do the work in between cleaning it, finding what matters, and presenting it in a way that drives real decisions. I use Python, Pandas, NumPy, Matplotlib, and Excel across the whole pipeline: from messy spreadsheets to finished dashboards.",
+    "detailedBio": "I'm a MCA student at Institute of Management Research and Development, Shirpur, building expertise in Python, data analysis, and statistical modeling. I enjoy transforming raw data into clear, actionable insights and developing AI-driven solutions to real-world problems. With certifications in Python and IT, along with a track record of hands-on projects, I aim to contribute wherever data and technology can make a difference.",
+    "location": "Shirpur, Maharashtra, India",
+    "email": "chavanrohit2213@gmail.com",
+    "resume": "/resume.pdf",
+    "resumeDownloadName": "Rohit_Chavan_Resume.pdf",
+    "socialLinks": {
+      "github": "https://github.com/Rohit7798-ai",
+      "linkedin": "https://www.linkedin.com/in/chavanrohittt",
+      "medium": "https://medium.com/@chavanrohit",
+      "twitter": "@chavanrohittt"
+    },
+    "stats": [
+      {
+        "number": "100K+",
+        "label": "Records Processed",
+        "description": "Data Pipelines"
+      },
+      {
+        "number": "5+",
+        "label": "Projects",
+        "description": "Data & AI Solutions"
+      },
+      {
+        "number": "5+",
+        "label": "Certifications",
+        "description": "Python & IT"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "name": "Python",
+      "level": 95,
+      "category": "python",
+      "description": "Writing Python scripts"
+    },
+    {
+      "name": "Data Analysis",
+      "level": 90,
+      "category": "analysis",
+      "description": "Statistical analysis & data insights"
+    },
+    {
+      "name": "Pandas",
+      "level": 90,
+      "category": "python",
+      "description": "Expert data manipulation & cleaning"
+    },
+    {
+      "name": "NumPy",
+      "level": 85,
+      "category": "libraries",
+      "description": "Numerical computing & array operations"
+    },
+    {
+      "name": "Matplotlib",
+      "level": 85,
+      "category": "libraries",
+      "description": "Data visualization & plotting"
+    },
+    {
+      "name": "Statistical Modeling",
+      "level": 85,
+      "category": "analysis",
+      "description": "Hypothesis testing & predictive models"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2026 - 2028",
+      "title": "Master of Computer Applications (MCA)",
+      "company": "Institute of Management Research and Development, Shirpur",
+      "description": "Advanced studies in computer applications, distributed architectures, software engineering, and large-scale data science solutions."
+    },
+    {
+      "year": "2023 - 2026",
+      "title": "BSc Data Science",
+      "company": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon",
+      "description": "Relevant Coursework: Machine Learning, Statistical Analysis, Database Management, Data Structures, Algorithms"
+    },
+    {
+      "year": "2025",
+      "title": "Intern - College Tips",
+      "company": "Remote Internship",
+      "description": "Engaged in online internship activities aimed at boosting creativity and social media strategies."
+    },
+    {
+      "year": "2022",
+      "title": "Higher Secondary Certificate (XII)",
+      "company": "R.C. Patel Junior College, Shirpur",
+      "description": "Completed higher secondary education with focus on science subjects."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "365 Data Science: Data Cleaning and Preprocessing with pandas",
+      "issuer": "365 Data Science",
+      "credential": "Certificate of Achievement • 5 CPE Credits",
+      "image": "/uploads/data-cleaning-and-preprocessing-with-pandas-365.webp"
+    },
+    {
+      "title": "Kaggle: Pandas",
+      "issuer": "Kaggle",
+      "credential": "Certificate of Completion",
+      "image": "/uploads/1a2a8169-37d1-4ec7-adaf-7d303df90df3.webp"
+    },
+    {
+      "title": "Deloitte: Data Analytics Job Simulation",
+      "issuer": "Deloitte",
+      "credential": "Certificate of Completion",
+      "image": "/uploads/97c2e73b-64d8-4c48-8966-0dad4b39046f.webp"
+    },
+    {
+      "title": "Kaggle: Intro to Machine Learning",
+      "issuer": "Kaggle",
+      "credential": "Certificate of Completion",
+      "image": "/uploads/ea446889-743c-4bf0-a5c0-5eb1f6d13945.webp"
+    },
+    {
+      "title": "CollegeTips.in: Summer Internship 2025",
+      "issuer": "CollegeTips.in",
+      "credential": "Internship Offer Letter",
+      "image": "/uploads/collegetips-internship-offer-letter.webp"
+    }
+  ],
+  "projects": [
+    {
+      "id": 11,
+      "title": "MediBot - Medical RAG Assistant",
+      "category": "AI & Machine Learning",
+      "year": "2025",
+      "image": "/medibot-cover.webp",
+      "description": "An AI-powered medical assistant application built with Retrieval-Augmented Generation (RAG). It provides accurate, context-grounded answers to medical queries based on reference literature (The Gale Encyclopedia of Medicine) using LangChain, Hugging Face models, FAISS vector search, and Streamlit.",
+      "technologies": [
+        "Python",
+        "RAG",
+        "LangChain",
+        "Llama 3.1 8B",
+        "FAISS",
+        "Hugging Face",
+        "Streamlit",
+        "MiniLM-L6-v2"
+      ],
+      "github": "https://github.com/Rohit7798-ai/medibot",
+      "features": [
+        "Retrieval-Augmented Generation: Retrieves relevant reference passages before generating answers to minimize hallucination.",
+        "Document Ingestion Pipeline: Automatically parses PDF medical texts, splits them into semantic chunks, and creates vector embeddings.",
+        "Vector Store Search: Uses FAISS (Facebook AI Similarity Search) with Sentence Transformers for fast similarity lookup.",
+        "LLM Integration: Uses Meta Llama 3.1 8B Instruct through Hugging Face endpoints for natural language responses.",
+        "Streamlit Web Interface: Interactive chat UI with conversational history and reference source citations with page numbers.",
+        "Command-Line Testing: Standalone terminal interface to test retrieval and prompt chains directly."
+      ]
+    },
+    {
+      "id": 10,
+      "title": "LuminaViz - Interactive Analytics Dashboard",
+      "category": "Data Science & Web",
+      "year": "2025",
+      "image": "/assets/luminaviz-UoP_lkp-.webp",
+      "description": "An interactive web application that empowers users to upload custom datasets (CSV/Excel) and instantly generate dynamic visual dashboards. Features highly customizable chart modules including bar graphs, scatter plots, line trends, and donut charts with auto-inferred data types, responsive resizing, and clean analytical insights.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "TailwindCSS",
+        "Recharts",
+        "CSV/Excel Parser"
+      ],
+      "live": "https://luminaviz.netlify.app/"
+    },
+    {
+      "id": 1,
+      "title": "Netflix Data Analysis Project",
+      "category": "Data Analysis",
+      "year": "2025",
+      "image": "/uploads/1b1a06e0-9aff-45c7-a7e7-e9a02971cb69.webp",
+      "description": "Netflix Data Analysis Project | Jun 2025 – Jul 2025. Analysis of Netflix content growth over time, popular genres and countries, clear dominance of Movies over TV Shows, and key content contributors (e.g., US, India)",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Matplotlib",
+        "Seaborn",
+        "Jupyter"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Telecom Customer Churn Analysis",
+      "category": "Predictive Analytics",
+      "year": "2025",
+      "image": "/assets/telecom-churn-analysis-CMTomBhN.webp",
+      "description": "Analyzed churn across 7,000+ customer records, identifying an overall churn rate of 26.5% with month-to-month contract holders churning at 42.5% vs. just 3.2% for two-year contracts. Segmented churn by tenure, payment method, and service bundles; found 40%+ churn in the 0-2 month cohort and 44% churn for electronic-check payers. Produced a strategic recommendations report covering onboarding campaigns, senior-citizen outreach, and AutoPay incentives projected to reduce churn by up to 30+ percentage points.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Seaborn",
+        "Churn Analytics",
+        "Predictive Modeling"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Superstore Business Performance Analysis",
+      "category": "Business Analytics",
+      "year": "2025",
+      "image": "/assets/superstore-performance-DCUSBugt.webp",
+      "description": "Explored 9,994 retail transaction records spanning multiple years, segmenting $2.2M+ in revenue by shipping mode, customer type, and geography. Identified furniture as a loss-making category (Tables: -$17,725 despite $206K in sales) and Technology as the top profit driver ($145K+), enabling prioritized product-mix recommendations. Mapped geographic concentration risk—California alone accounts for 37% of top-market sales—and proposed regional diversification strategies.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Matplotlib",
+        "Business Analytics",
+        "Financial Analysis"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Student Depression Analysis",
+      "category": "Behavioral Analytics",
+      "year": "2025",
+      "image": "/assets/student-depression-analysis-CRtVjwKe.webp",
+      "description": "Processed 27,901 records across 18 demographic, academic, lifestyle, and mental-health features to surface key depression risk factors. Found that financial stress, poor sleep (<5 hrs), high academic pressure (levels 3-5), and unhealthy diet are the strongest correlates of depression among 18-34-year-olds. Visualized results through heatmaps, bar charts, and age-trend line plots; delivered actionable insights for early intervention targeting.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Seaborn",
+        "Matplotlib",
+        "Behavioral Analytics"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "AI Impact on Jobs by 2030",
+      "category": "Predictive Modeling",
+      "year": "2025",
+      "image": "/assets/ai-jobs-impact-wYzQ0UmL.webp",
+      "description": "Analyzed 3,000 job records including salary, AI Exposure Index, Automation Probability, and skill profiles to categorize roles into low/medium/high automation risk bands. Challenged the assumption that high-paying jobs are automation-safe; identified future-proof roles including Doctor, Research Scientist, AI Engineer, Nurse, and Teacher based on skill indicators. Demonstrated that skills matter more than education credentials alone in predicting automation resilience.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Seaborn",
+        "Predictive Modeling"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Student Performance Analysis",
+      "category": "Statistical Analysis",
+      "year": "2024",
+      "image": "/assets/student-performance-dashboard-D00K1Oxr.webp",
+      "description": "Students who completed the test preparation course scored significantly higher on average. Students with standard lunch performed better than those with free/reduced lunch. Female students tend to score higher in reading and writing. Strong correlation exists between reading and writing scores.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Matplotlib",
+        "Statistical Analysis"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Trader Behavior vs Bitcoin Market Sentiment",
+      "category": "Financial Analytics",
+      "year": "2024",
+      "image": "/assets/bitcoin-sentiment-analysis-BPI2lpUe.webp",
+      "description": "Higher risk and larger position sizes during Fear days. Sell-side trades dominate during Extreme Greed. Volatility increases profitability spread during emotional market conditions.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Financial Analysis",
+        "Sentiment Analysis"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Titanic Survival Analysis",
+      "category": "Statistical Modeling",
+      "year": "2024",
+      "image": "/assets/titanic-survival-analysis-BuUkA5yO.webp",
+      "description": "Gender: Females had a much higher survival rate compared to males. Ticket Class: First and second-class passengers survived more often than those in third class. Embarkation Point: Passengers boarding at Southampton experienced the highest fatalities. Family Size: Having many siblings or spouses on board was linked to lower survival chances. Age & Fare: Younger passengers and those who paid fares above the median had better odds of survival.",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Data Analysis",
+        "Statistical Modeling"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "IPL Auction 2023 - Insightful Summary",
+      "category": "Sports Analytics",
+      "year": "2024",
+      "image": "/assets/ipl-auction-summary-BhFJOa8v.webp",
+      "description": "Summarized auction dynamics across teams, player categories, and bid patterns to surface spend efficiency and value picks.",
+      "technologies": [
+        "Excel",
+        "Python",
+        "Data Analysis",
+        "Sports Analytics"
+      ]
+    }
+  ]
+}

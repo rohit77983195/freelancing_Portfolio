@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050404">
+<title>Rohit Chavan — Ability Card</title>
+<link rel="icon" href="../assets/migrated/favicon.png" sizes="48x48">
+<style>
+@font-face{font-family:"Onest";font-style:normal;font-display:swap;font-weight:100 900;src:url(../fonts/onest-latin.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";src:url(../fonts/eb-garamond-latin.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{color-scheme:dark;--ink:#c8b48f;--dim:#8a7c68;--hint:#bdaa89}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:#050404;overscroll-behavior:none}
+body{font-family:"Onest","Gill Sans",system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none}
+.stage{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:1.5rem;background:radial-gradient(60% 48% at 50% 46%,#2a2220 0%,#120f0f 58%,#050404 100%)}
+.mark{position:fixed;top:max(26px,env(safe-area-inset-top));left:max(30px,env(safe-area-inset-left));z-index:2;font:500 12px/1 "Gill Sans","Gill Sans MT",Futura,system-ui,sans-serif;letter-spacing:.34em;text-transform:uppercase;opacity:.9;pointer-events:none}
+.mark small{display:block;margin-top:9px;font:italic 400 13px/1 "EB Garamond",Georgia,serif;letter-spacing:.04em;text-transform:none;color:var(--dim)}
+.back{position:fixed;top:max(1rem,env(safe-area-inset-top));right:max(1rem,env(safe-area-inset-right));z-index:3;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1rem;border-radius:999px;background:rgba(232,228,224,.1);color:#E8E4E0;border:1px solid rgba(232,228,224,.16);font:500 .875rem/1 "Onest",system-ui,sans-serif;text-decoration:none;cursor:pointer;backdrop-filter:blur(10px)}
+.back:hover{background:rgba(232,228,224,.18)}
+.back:focus-visible{outline:2px solid #C4B0B0;outline-offset:3px}
+.hc{position:relative;width:min(84vw,calc(80svh * .716),34rem);aspect-ratio:1040/1452;padding:0;border:0;background:none;cursor:pointer;
+  perspective:1100px;touch-action:none;-webkit-tap-highlight-color:transparent;
+  --rx:0deg;--ry:0deg;--px:0;--py:0;--lift:0;opacity:0;transform:translateY(18px) scale(.96);transition:opacity .6s ease,transform .9s cubic-bezier(.16,1,.3,1)}
+body.ready .hc{opacity:1;transform:none}
+.hc__aura{position:absolute;inset:-18% -16%;z-index:0;pointer-events:none;opacity:calc(.62 + var(--lift) * .38);
+  background:radial-gradient(54% 44% at 50% 44%,rgba(230,176,110,.4),rgba(154,98,74,.14) 44%,transparent 70%)}
+.hc__in{position:absolute;inset:0;z-index:1;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .85s cubic-bezier(.16,1,.3,1)}
+.hc.flip .hc__in{transform:rotateX(var(--rx)) rotateY(calc(180deg + var(--ry)))}
+.hc.live .hc__in{transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.hc__face{position:absolute;inset:0;border-radius:4.2%/3%;overflow:hidden;isolation:isolate;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  box-shadow:0 34px 70px -26px rgba(0,0,0,.9),0 4px 14px -6px rgba(0,0,0,.55)}
+.hc__back{transform:rotateY(180deg)}
+.hc__plate,.hc__backimg{position:absolute;inset:0;display:block;width:100%;height:100%}
+.hc__win{position:absolute;left:8.41%;top:14.8%;width:83.18%;height:36.4%;overflow:hidden}
+.hc__win img{position:absolute;left:-8%;top:-8%;width:116%;height:116%;display:block}
+.hc__bg{transform:translate3d(calc(var(--px) * 4.4%),calc(var(--py) * 4.4%),0) scale(1.015)}
+.hc__sub{transform:translate3d(calc(var(--px) * 1.7%),calc(var(--py) * 1.7%),0)}
+.hc__wsh{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 22px rgba(0,0,0,.45);mix-blend-mode:soft-light;
+  background:linear-gradient(100deg,rgba(255,236,206,.16),transparent 42%)}
+.hc__foil,.hc__sheen,.hc__glare{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hc__foil::before,.hc__sheen::before,.hc__glare::before{content:"";position:absolute;display:block}
+.hc__foil{mix-blend-mode:color-dodge;opacity:calc(.2 + var(--lift) * .22);
+  -webkit-mask-image:url(../card/body.webp);mask-image:url(../card/body.webp);-webkit-mask-size:100% 100%;mask-size:100% 100%}
+.hc__foil::before{inset:-12% -80%;transform:translate3d(calc(var(--px) * -22%),0,0);
+  background:linear-gradient(112deg,transparent 28%,rgba(255,104,170,.4) 40%,rgba(255,214,120,.46) 48%,rgba(120,226,255,.4) 56%,transparent 68%)}
+.hc__back .hc__foil{-webkit-mask-image:none;mask-image:none;mix-blend-mode:screen;opacity:calc(.2 + var(--lift) * .22)}
+.hc__back .hc__foil::before{background:linear-gradient(108deg,transparent 30%,rgba(196,142,86,.3) 43%,rgba(255,221,166,.42) 50%,rgba(178,134,92,.3) 57%,transparent 70%)}
+.hc__sheen{mix-blend-mode:screen;opacity:calc(.34 + var(--lift) * .34);
+  -webkit-mask-image:url(../card/sheen.webp);mask-image:url(../card/sheen.webp);-webkit-mask-size:100% 100%;mask-size:100% 100%}
+.hc__sheen::before{inset:0 -100%;transform:translate3d(calc(var(--px) * 26%),0,0);
+  background:linear-gradient(100deg,transparent 41%,rgba(255,243,212,1) 49%,rgba(255,224,164,.42) 55%,transparent 62%)}
+.hc__glare{mix-blend-mode:soft-light}
+.hc__glare::before{inset:-50%;transform:translate3d(calc(var(--px) * 23%),calc(var(--py) * 21%),0);
+  background:radial-gradient(21% 16% at 50% 44%,rgba(255,251,238,.55),rgba(255,248,230,.12) 44%,transparent 72%)}
+.hc__rim{position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+  box-shadow:inset 0 0 0 1px rgba(255,226,170,.3),inset 0 0 26px -6px rgba(0,0,0,.55);
+  background:linear-gradient(102deg,rgba(0,0,0,.22),transparent 34%,transparent 66%,rgba(0,0,0,.26))}
+.hc__hint{font:500 .6875rem/1 ui-monospace,"SF Mono",Menlo,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:rgba(232,228,224,.6)}
+.hc__ht{display:none}
+@media (hover:none){.hc__hm{display:none}.hc__ht{display:inline}}
+@media (prefers-reduced-motion:reduce){.hc,.hc__in{transition:transform .4s ease,opacity .4s ease}}
+</style>
+</head>
+<body>
+<p class="mark" aria-hidden="true">Rohit Chavan<small>Ability card</small></p>
+<a class="back" id="backBtn" href="../">← Portfolio</a>
+<main class="stage" id="stage">
+  <button class="hc" id="hc" aria-label="Rohit Chavan's ability card: Machine Learning 90, Data Analytics 88, Interactive Dashboards 85, Research 80. Click or press Enter or F to flip.">
+    <i class="hc__aura"></i>
+    <span class="hc__in">
+      <span class="hc__face hc__front">
+        <span class="hc__win">
+          <img class="hc__bg" src="../card/win_bg.webp" alt="" decoding="async">
+          <img class="hc__sub" src="../card/win_sub.webp" alt="" decoding="async">
+          <i class="hc__wsh"></i>
+        </span>
+        <img class="hc__plate" src="../card/plate.webp" alt="Rohit Chavan's ability card: Machine Learning 90, Data Analytics 88, Interactive Dashboards 85, Research 80." decoding="async">
+        <i class="hc__foil"></i><i class="hc__sheen"></i><i class="hc__glare"></i><i class="hc__rim"></i>
+      </span>
+      <span class="hc__face hc__back">
+        <img class="hc__backimg" src="../card/back.webp" alt="" decoding="async">
+        <i class="hc__foil"></i><i class="hc__glare"></i><i class="hc__rim"></i>
+      </span>
+    </span>
+  </button>
+  <p class="hc__hint"><span class="hc__hm">Move across the card</span><span class="hc__ht">Tilt or drag it</span> · tap or press F to flip</p>
+</main>
+<script>
+(() => {
+  const hc = document.getElementById('hc'), stage = document.getElementById('stage'), backBtn = document.getElementById('backBtn');
+  const calm = matchMedia('(prefers-reduced-motion:reduce)');
+  const RX = 11, RY = 14;
+  let tx = 0, ty = 0, cx = 0, cy = 0, held = false, t0 = performance.now();
+  const clamp = v => Math.max(-1, Math.min(1, v));
+
+  function step(now){
+    const sway = (held || calm.matches) ? 0 : 1;
+    const t = (now - t0) / 1000;
+    cx += ((tx + sway * Math.sin(t * .62) * .34) - cx) * .12;
+    cy += ((ty + sway * Math.sin(t * .47 + 1.1) * .22) - cy) * .12;
+    const S = hc.style;
+    S.setProperty('--px', cx.toFixed(4)); S.setProperty('--py', cy.toFixed(4));
+    S.setProperty('--ry', (cx * RY).toFixed(2) + 'deg'); S.setProperty('--rx', (-cy * RX).toFixed(2) + 'deg');
+    S.setProperty('--lift', Math.min(1, Math.hypot(cx, cy) * 1.3).toFixed(3));
+    requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+
+  stage.addEventListener('pointermove', e => {
+    const r = hc.getBoundingClientRect(); if (!r.width) return;
+    const u = (e.clientX - r.left) / r.width, v = (e.clientY - r.top) / r.height;
+    if (u < -.4 || u > 1.4 || v < -.35 || v > 1.35){ held = false; tx = ty = 0; return; }
+    held = true; hc.classList.add('live'); tx = clamp((u - .5) * 2); ty = clamp((v - .5) * 2);
+  }, { passive: true });
+  stage.addEventListener('pointerleave', () => { held = false; tx = ty = 0; });
+
+  let from = null;
+  hc.addEventListener('pointerdown', e => { from = [e.clientX, e.clientY]; try { hc.setPointerCapture(e.pointerId); } catch (_) {} });
+  hc.addEventListener('pointerup', e => {
+    if (from && Math.hypot(e.clientX - from[0], e.clientY - from[1]) < 9) hc.classList.toggle('flip');
+    from = null;
+  });
+  addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' '){ if (document.activeElement === hc){ e.preventDefault(); hc.classList.toggle('flip'); } }
+    if (e.key === 'f' || e.key === 'F'){ e.preventDefault(); hc.classList.toggle('flip'); }
+    if (e.key === 'Escape' && window.parent !== window){ parent.postMessage({ holo: 'close' }, '*'); }
+  });
+  addEventListener('deviceorientation', e => {
+    if (held || e.gamma == null) return;
+    tx = clamp(e.gamma / 28); ty = clamp(((e.beta == null ? 45 : e.beta) - 45) / 30);
+  });
+
+  if (window.parent !== window) {
+    backBtn.hidden = true;
+    parent.postMessage({ holo: 'up' }, '*');
+    parent.postMessage({ holo: 'progress', p: 1 }, '*');
+  }
+  Promise.all([...document.querySelectorAll('img')].map(im => im.decode ? im.decode().catch(() => {}) : Promise.resolve())).then(() => {
+    document.body.classList.add('ready');
+    window.__holo = { ready: true };
+    if (window.parent !== window) parent.postMessage({ holo: 'ready' }, '*');
+  });
+})();
+</script>
+</body>
+</html>
